@@ -29,12 +29,12 @@ Read the requirements first: these builds target ROMs built on the LineageOS dev
 | Galaxy S10 5G | `beyondx` | [android_device_samsung_beyondx](https://github.com/Exynos982x-OrangeFox/android_device_samsung_beyondx) | 🧪 Needs testing |
 | Galaxy Note10 | `d1` | [android_device_samsung_d1](https://github.com/Exynos982x-OrangeFox/android_device_samsung_d1) | 🧪 Needs testing |
 | Galaxy Note10 5G | `d1x` | [android_device_samsung_d1x](https://github.com/Exynos982x-OrangeFox/android_device_samsung_d1x) | 🧪 Needs testing |
-| Galaxy Note10+ | `d2s` | [android_device_samsung_d2s](https://github.com/Exynos982x-OrangeFox/android_device_samsung_d2s) | 🧪 Needs testing |
+| Galaxy Note10+ | `d2s` | [android_device_samsung_d2s](https://github.com/Exynos982x-OrangeFox/android_device_samsung_d2s) | ✅ Tested |
 | Galaxy Note10+ 5G | `d2x` | [android_device_samsung_d2x](https://github.com/Exynos982x-OrangeFox/android_device_samsung_d2x) | 🧪 Needs testing |
 | Galaxy F62 | `f62` | [android_device_samsung_f62](https://github.com/Exynos982x-OrangeFox/android_device_samsung_f62) | 🧪 Needs testing |
 
-Tested ROMs so far: **Evolution X 16.0** and **Project Infinity-X 3.12** on the Galaxy S10+
-([details](https://github.com/Exynos982x-OrangeFox/OrangeFox_Exynos982x#tested-roms)).
+Tested ROMs so far: **Evolution X**, **Project Infinity-X** and **Matrixx** on the Galaxy S10+,
+**Evolution X** and **LineageOS 23.2** on the Galaxy Note10+ ([details](https://github.com/Exynos982x-OrangeFox/OrangeFox_Exynos982x#tested-roms)).
 
 All devices share the [common tree](https://github.com/Exynos982x-OrangeFox/android_device_samsung_exynos9820-common).
 Each device tree's README explains how to build it.
